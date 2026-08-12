@@ -1,0 +1,1 @@
+# Ayat-ul-kursi
