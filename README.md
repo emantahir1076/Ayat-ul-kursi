@@ -89,3 +89,18 @@ Ayat-ul-Kursi/
 │   └── 9.mp3
 │
 └── README.md
+
+
+---
+
+## 🤝 Contribution
+
+This project is a fork of the original Ayat-ul-Kursi project by
+[emantahir1076](https://github.com/emantahir1076).
+
+Additional improvements in this fork include:
+
+-  Quran recitation for individual slides
+-  Day / Night mode
+-  Play / Pause audio controls
+-  Improved user interaction
